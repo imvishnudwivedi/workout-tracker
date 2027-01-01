@@ -55,4 +55,4 @@ article .actions { grid-column: 1 / -1; margin-left: -1.1rem; }
   article .actions { grid-column: auto; margin: 0; }
 }
 .numbers { font-size: 1.15rem; font-weight: 650; font-variant-numeric: tabular-nums; }
-.best { margin-left: .6rem; color: var(--accent); }
+.best { display: inline-block; margin-left: .6rem; color: var(--accent); white-space: nowrap; }
